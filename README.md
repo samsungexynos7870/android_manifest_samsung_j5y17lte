@@ -17,7 +17,7 @@ $ git clone https://github.com/samsungexynos7870/android_manifest_samsung_j5y17l
 $ repo sync --force-sync --no-clone-bundle --no-tags -v
 
 # Build
-$ . build/envsetup.sh && brunch lineage_j5y17lte-userdebug
+$ . build/envsetup.sh && brunch lineage_j5y17lte-cp2a-userdebug
 ```
 
 ## Credits
